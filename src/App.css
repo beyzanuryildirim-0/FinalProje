@@ -1,0 +1,21 @@
+
+ /* B&B Özel Kart ve Gölgelendirme Tasarımları */
+.bg-gray-oval {
+  background-color: #eaeaea !important;
+}
+
+.main-container {
+  background-color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+}
+
+.custom-navbar {
+  background-color: #3b62cc !important;
+}
+
+/* Resimlerin taşmasını ve bozulmasını önleyen kural */
+.product-img {
+  mix-blend-multiply: multiply;
+  object-fit: contain;
+}
